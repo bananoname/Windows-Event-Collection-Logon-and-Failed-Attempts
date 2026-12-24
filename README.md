@@ -1,3 +1,9 @@
+# Windows Event Collection - Logon and Failed Attempts
+
+Dashboard Splunk (Simple XML) theo dõi đăng nhập Windows: đăng nhập thành công, sai mật khẩu, tài khoản bị khoá, tạo, xoá hoặc vô hiệu hoá.
+
+Cách dùng: trong Splunk chọn *Dashboards → Create New Dashboard → Classic Dashboards → Edit → Source*, dán đoạn XML bên dưới rồi đổi `index` cho khớp hệ thống của bạn. Các dashboard khác: [dashboard-splunk](https://github.com/bananoname/dashboard-splunk).
+
 ```
 <form version="1.1" theme="dark">
   <label>Windows Event Collection - Logon and Failed Attempts</label>
